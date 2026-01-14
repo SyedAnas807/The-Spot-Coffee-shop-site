@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="The Spot Coffee Shop - Your daily spot for coffee, community, and connection in Downtown Fort Payne, AL. Serving crafted drinks and delicious bites.">
+    <meta name="keywords" content="coffee shop, Fort Payne, Alabama, cafe, latte, espresso, breakfast, sandwiches">
+    <title>The Spot Coffee Shop | Downtown Fort Payne, AL</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">The Spot</span>
+                <span class="logo-tagline">Coffee Shop</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">The Vibe</a></li>
+                <li><a href="#contact" class="nav-link">Visit Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-background">
+            <img src="images/hero_latte_art.png" alt="Barista pouring latte art" class="hero-image">
+        </div>
+        <div class="hero-content">
+            <div class="hero-logo">
+                <span class="hero-logo-main">The Spot</span>
+                <span class="hero-logo-sub">Coffee Shop</span>
+            </div>
+            <h1 class="hero-headline">Your Daily Spot for Coffee, Community, & Connection.</h1>
+            <p class="hero-subheadline">Located in the Heart of Downtown Fort Payne.</p>
+            <div class="hero-cta-wrapper">
+                <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+                <div class="scroll-indicator">
+                    <span class="scroll-text">Scroll to Explore</span>
+                    <div class="scroll-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 5v14M19 12l-7 7-7-7" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content fade-in">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">More Than Just a Coffee Shop</h2>
+                    <p class="about-text">
+                        We're a gathering place where your morning ritual becomes a moment of connection.
+                        At The Spot, we believe in serving high-quality coffee and delicious food in a space
+                        that feels like home.
+                    </p>
+                    <p class="about-text">
+                        Every cup we pour is crafted with care, every dish prepared with locally-sourced
+                        ingredients, and every smile genuine. Whether you're catching up with friends,
+                        diving into a good book, or simply savoring a quiet moment, you'll find your
+                        place here.
+                    </p>
+                </div>
+                <div class="about-image fade-in">
+                    <img src="images/about_interior.png" alt="Cozy coffee shop interior" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="menu-header fade-in">
+                <span class="section-label">What We Serve</span>
+                <h2 class="section-title">Crafted Drinks & Delicious Bites</h2>
+                <p class="section-subtitle">
+                    From signature espresso drinks to hearty breakfast sandwiches,
+                    every item is made with love and the freshest ingredients.
+                </p>
+                <div class="menu-badge">
+                    <span>New! Updated Food & Drink Menu</span>
+                </div>
+            </div>
+
+            <!-- Drinks Section -->
+            <div class="menu-category">
+                <h3 class="category-title">Signature Drinks</h3>
+                <div class="menu-grid">
+                    <div class="menu-card fade-in">
+                        <div class="menu-card-image">
+                            <img src="images/menu_caramel_macchiato.png" alt="Caramel Macchiato" loading="lazy">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4 class="menu-item-name">Caramel Macchiato</h4>
+                            <p class="menu-item-desc">Rich espresso layered with vanilla-infused steamed milk and topped
+                                with caramel drizzle.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card fade-in">
+                        <div class="menu-card-image">
+                            <img src="images/menu_matcha_latte.png" alt="Matcha Latte" loading="lazy">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4 class="menu-item-name">Matcha Latte</h4>
+                            <p class="menu-item-desc">Premium ceremonial-grade matcha whisked with steamed milk for a
+                                smooth, earthy experience.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card fade-in">
+                        <div class="menu-card-image">
+                            <img src="images/menu_iced_coffee.png" alt="Iced Coffee" loading="lazy">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4 class="menu-item-name">Iced Coffee</h4>
+                            <p class="menu-item-desc">Cold-brewed perfection, served over ice with a hint of cream for
+                                ultimate refreshment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Food Section -->
+            <div class="menu-category">
+                <h3 class="category-title">Delicious Bites</h3>
+                <div class="menu-grid">
+                    <div class="menu-card fade-in">
+                        <div class="menu-card-image">
+                            <img src="images/menu_breakfast_bagel.png" alt="Loaded Breakfast Bagel" loading="lazy">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4 class="menu-item-name">Loaded Breakfast Bagel</h4>
+                            <p class="menu-item-desc">Toasted everything bagel with cream cheese, crispy bacon, fried
+                                egg, and fresh avocado.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card fade-in">
+                        <div class="menu-card-image">
+                            <img src="images/menu_turkey_avocado.png" alt="Turkey Avocado Sandwich" loading="lazy">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4 class="menu-item-name">Turkey Avocado Sandwich</h4>
+                            <p class="menu-item-desc">Sliced turkey breast with fresh avocado, crisp lettuce, and
+                                house-made aioli on artisan bread.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="gallery-header fade-in">
+                <span class="section-label">The Atmosphere</span>
+                <h2 class="section-title">Our Cozy Corner</h2>
+                <p class="section-subtitle">
+                    Step inside and experience the warmth. Natural light, comfortable seating,
+                    and the aroma of freshly brewed coffee await you.
+                </p>
+            </div>
+            <div class="gallery-carousel">
+                <div class="carousel-container" id="carousel">
+                    <div class="carousel-track" id="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="images/gallery_seating.png" alt="Cozy seating area" loading="lazy">
+                            <div class="slide-caption">Comfortable Seating</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/gallery_coffee_bar.png" alt="Coffee bar" loading="lazy">
+                            <div class="slide-caption">Our Coffee Bar</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/gallery_coffee_pastry.png" alt="Coffee and pastry" loading="lazy">
+                            <div class="slide-caption">Morning Delights</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-btn-prev" id="carousel-prev" aria-label="Previous slide">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+                <button class="carousel-btn carousel-btn-next" id="carousel-next" aria-label="Next slide">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6" />
+                    </svg>
+                </button>
+                <div class="carousel-dots" id="carousel-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Footer Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-header fade-in">
+                <span class="section-label">Come Visit</span>
+                <h2 class="section-title">We'd Love to See You</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>101 Gault Ave N<br>Fort Payne, AL 35967</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+12569791287">+1 256-979-1287</a></p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:thespotfp@gmail.com">thespotfp@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-card hours-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Hours</h4>
+                            <div class="hours-grid">
+                                <span>Monday - Friday</span>
+                                <span>7:00 AM - 5:00 PM</span>
+                                <span>Saturday</span>
+                                <span>8:00 AM - 4:00 PM</span>
+                                <span>Sunday</span>
+                                <span>Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/thespotfp" target="_blank" rel="noopener noreferrer"
+                            class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                            <span>Follow Us on Facebook</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-map fade-in">
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3289.908753562873!2d-85.72017!3d34.43872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x888b8746fcdf8b25%3A0x51e65b4d5d8cddb7!2s101%20Gault%20Ave%20N%2C%20Fort%20Payne%2C%20AL%2035967!5e0!3m2!1sen!2sus!4v1704300000000!5m2!1sen!2sus"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" title="The Spot Coffee Shop Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">The Spot</span>
+                    <span class="logo-tagline">Coffee Shop</span>
+                </div>
+                <p class="footer-tagline">Your Daily Spot for Coffee, Community, & Connection.</p>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">&copy; 2026 The Spot Coffee Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
